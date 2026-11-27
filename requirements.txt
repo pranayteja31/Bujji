@@ -1,0 +1,22 @@
+# Bujji v3 — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Speech recognition
+faster-whisper>=1.1.0
+sounddevice>=0.4.6
+numpy>=1.26.0
+
+# AI / LLM
+google-genai>=1.5.0
+
+# Text-to-speech
+edge-tts>=6.1.9
+
+# Audio playback
+pygame>=2.5.2
+
+# Audio duration measurement
+mutagen>=1.47.0
+
+# ESP32 serial communication
+pyserial>=3.5
